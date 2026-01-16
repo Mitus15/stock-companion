@@ -1,0 +1,8 @@
+name = "stock-companion-api"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "stock-companion"
+database_id = "920f267c-7c29-4a25-bd0a-b30ed90f2f89"
